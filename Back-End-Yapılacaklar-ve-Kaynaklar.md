@@ -62,15 +62,15 @@
 
 ### URL yolları, girdileri ve çıktıları belirlenecek
 * front-endi besleyecek URLler tanımlanacak
-** metodları (POST, GET, PUT, DELETE) 
-** parametreleri
-** status code ları (başarılı 200, başarısız 400...)
-** isteklere göre getirecekleri veriler
+* * metodları (POST, GET, PUT, DELETE) 
+* * parametreleri
+* * status code ları (başarılı 200, başarısız 400...)
+* * isteklere göre getirecekleri veriler
 
 ### Rest api oluşturulacak
 * rest-framework kullanılarak 
-** modeller serialize edilecek
-** duruma göre restful viewler oluşturulacak (istatistik, görselleştirme...)
+* * modeller serialize edilecek
+* * duruma göre restful viewler oluşturulacak (istatistik, görselleştirme...)
 
 ## Kaynaklar
 https://docs.djangoproject.com/en/2.0/topics/db/models/
