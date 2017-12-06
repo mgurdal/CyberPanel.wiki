@@ -43,7 +43,7 @@
 * çözentakımlar (Foreign-key)
 
 **S_Kategori**
-*Reverse
+* Reverse
 * Pwn
 * Web
 * Crypto
@@ -71,3 +71,9 @@
 * rest-framework kullanılarak 
 ** modeller serialize edilecek
 ** duruma göre restful viewler oluşturulacak (istatistik, görselleştirme...)
+
+## Kaynaklar
+https://docs.djangoproject.com/en/2.0/topics/db/models/
+http://www.django-rest-framework.org/
+http://www.marinamele.com/taskbuster-django-tutorial/install-and-configure-posgresql-for-django
+https://www.digitalocean.com/community/tutorials/how-to-use-postgresql-with-your-django-application-on-ubuntu-14-04
