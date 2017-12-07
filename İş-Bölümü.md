@@ -6,7 +6,7 @@
 
 ### Back End
 * İsmail Bozkurt
-* Atakan
+* Atakan Argın
 
 ### Dev Ops
 * Mehmet Gürdal
